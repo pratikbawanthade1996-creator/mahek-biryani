@@ -1,0 +1,1517 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mehek Biryani – QR Menu</title>
+
+  <style>
+    :root {
+      --bg-dark: #0f0f0f;
+      --card-dark: #1a1a1a;
+      --text-light: #f5f5f5;
+      --text-muted: #bdbdbd;
+      --accent: #d4a373;
+      --divider: #2a2a2a;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: var(--bg-dark);
+      color: var(--text-light);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      line-height: 1.6;
+    }
+
+    img {
+      width: 100%;
+      display: block;
+      border-radius: 12px;
+    }
+
+    /* HEADER */
+    header {
+      text-align: center;
+      padding: 20px 15px;
+      border-bottom: 1px solid var(--divider);
+    }
+
+    header h1 {
+      font-size: 24px;
+      letter-spacing: 1px;
+    }
+
+    header p {
+      font-size: 14px;
+      color: var(--text-muted);
+      margin-top: 5px;
+    }
+
+    /* STICKY TABS */
+    .tabs {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: var(--bg-dark);
+      border-bottom: 1px solid var(--divider);
+      display: flex;
+      overflow-x: auto;
+    }
+
+    .tabs a {
+      padding: 12px 16px;
+      font-size: 14px;
+      white-space: nowrap;
+      color: var(--text-muted);
+      text-decoration: none;
+      border-bottom: 2px solid transparent;
+    }
+
+    .tabs a:hover {
+      color: var(--text-light);
+    }
+
+    /* SECTIONS */
+    section {
+      padding: 20px 15px;
+      border-bottom: 1px solid var(--divider);
+    }
+
+    section h2 {
+      margin: 15px 0 10px;
+      font-size: 20px;
+      color: var(--accent);
+    }
+
+    /* MENU LIST */
+    .menu-list {
+      margin-top: 10px;
+    }
+
+    .menu-item {
+      display: flex;
+      justify-content: space-between;
+      padding: 8px 0;
+      border-bottom: 1px dashed var(--divider);
+      font-size: 15px;
+    }
+
+    .menu-item span {
+      color: var(--text-muted);
+      font-size: 13px;
+    }
+
+    .price {
+      color: var(--text-light);
+      font-weight: 500;
+      white-space: nowrap;
+    }
+
+    /* FOOTER */
+    footer {
+      text-align: center;
+      padding: 20px 10px;
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    .menu-cover {
+  padding: 15px;
+}
+
+.cover-img {
+  width: 100%;
+  border-radius: 16px;
+}
+
+  </style>
+</head>
+
+<body>
+
+<!-- MENU LITE COVER -->
+<section class="menu-cover">
+  <img src="images/menulite-00-cover.jpg" alt="Mahek Biryani Menu Cover" class="cover-img">
+</section>
+
+
+<!-- STICKY NAV -->
+<nav class="tabs">
+  <a href="#biryani">Biryani</a>
+  <a href="#papad-salad">Papad</a>
+  <a href="#soups">Soups</a>
+  <a href="#rolls">Rolls</a>
+  <a href="#chinese">Chinese</a>
+  <a href="#starters">Starters</a>
+  <a href="#veg-main">Veg</a>
+  <a href="#chicken-main">Chicken</a>
+  <a href="#mutton-main">Mutton</a>
+  <a href="#fish-egg">Fish & Egg</a>
+  <a href="#dal">Dal</a>
+  <a href="#rice-pulao">Rice</a>
+  <a href="#roti">Roti</a>
+  <a href="#thali">Thali</a>
+</nav>
+
+
+<!-- 01 BIRYANI & FAMILY PACKS -->
+<section id="biryani">
+  <img src="images/menulite-01-biryani-family-packs.jpg" alt="Biryani & Family Packs">
+
+  <h2>Biryani & Family Packs</h2>
+
+  <div class="menu-list">
+
+    <!-- MAHEK SPECIAL DUM BIRYANI -->
+    <div class="menu-item">
+      <div>Veg Biryani <span>(Half / Full / Family)</span></div>
+      <div class="price">₹110 / ₹200 / ₹500</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Chicken Biryani <span>(Half / Full / Family)</span></div>
+      <div class="price">₹110 / ₹200 / ₹500</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Mutton Biryani <span>(Half / Full / Family)</span></div>
+      <div class="price">₹150 / ₹260 / ₹850</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Keema Biryani <span>(Half / Full / Family)</span></div>
+      <div class="price">₹140 / ₹260 / ₹750</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Egg Biryani <span>(Half / Full / Family)</span></div>
+      <div class="price">₹90 / ₹170 / ₹400</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Extra Egg <span>(1 Pc.)</span></div>
+      <div class="price">₹20</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Extra Chicken <span>(1 Pc.)</span></div>
+      <div class="price">₹40</div>
+    </div>
+
+    <!-- BIRYANI SPECIAL -->
+    <div class="menu-item">
+      <div>Chicken Matka Biryani</div>
+      <div class="price">₹550</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Mutton Matka Biryani</div>
+      <div class="price">₹750</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Fish Biryani</div>
+      <div class="price">₹280</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Chicken Cockrail Matka Biryani</div>
+      <div class="price">₹650</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Chicken Hyderabadi Biryani <span>(Half / Full)</span></div>
+      <div class="price">₹140 / ₹230</div>
+    </div>
+
+  </div>
+</section>
+
+<!-- 02 PAPAD, SALAD & RAITA -->
+<section id="papad">
+  <img src="images/menulite-02-papad-salad-raita.jpg" alt="Papad, Salad & Raita">
+
+  <h2>Papad, Salad & Raita</h2>
+
+  <div class="menu-list">
+
+    <div class="menu-item">
+      <div>Roasted Papad</div>
+      <div class="price">₹25</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Fry Papad</div>
+      <div class="price">₹30</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Masala Papad</div>
+      <div class="price">₹50</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Papad Bhurji</div>
+      <div class="price">₹150</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Sindhi Papad</div>
+      <div class="price">₹70</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Green Salad</div>
+      <div class="price">₹60</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Dahi Kachumber</div>
+      <div class="price">₹80</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Boondi Raita</div>
+      <div class="price">₹70</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Veg Raita</div>
+      <div class="price">₹70</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Plain Curd</div>
+      <div class="price">₹50</div>
+    </div>
+
+  </div>
+</section>
+
+<!-- 03 SOUPS -->
+<section id="soups">
+  <img src="images/menulite-03-soups.jpg" alt="Soups">
+
+  <h2>Soups (Veg & Non-Veg)</h2>
+
+  <div class="menu-list">
+
+    <div class="menu-item">
+      <div>Tomato Soup</div>
+      <div class="price">₹120</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Veg Hot & Sour Soup</div>
+      <div class="price">₹130</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Veg Manchow Soup</div>
+      <div class="price">₹150</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Lemon Coriander Soup</div>
+      <div class="price">₹120</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Chicken Clear Soup</div>
+      <div class="price">₹130</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Chicken Hot & Sour Soup</div>
+      <div class="price">₹150</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Chicken Manchow Soup</div>
+      <div class="price">₹160</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Chicken Shorba</div>
+      <div class="price">₹150</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Mutton Shorba</div>
+      <div class="price">₹180</div>
+    </div>
+
+  </div>
+</section>
+
+<!-- 04 ROLLS & PARATHA -->
+<section id="rolls">
+  <img src="images/menulite-04-rolls-paratha.jpg" alt="Rolls & Paratha">
+
+  <h2>Rolls & Paratha</h2>
+
+  <div class="menu-list">
+
+    <!-- ROLLS -->
+    <div class="menu-item">
+      <div>Veg Roll</div>
+      <div class="price">₹70</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Manchurian Roll</div>
+      <div class="price">₹80</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Paneer Roll</div>
+      <div class="price">₹90</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Paneer Cheese Roll</div>
+      <div class="price">₹130</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Egg Roll</div>
+      <div class="price">₹90</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Chicken Roll</div>
+      <div class="price">₹130</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Chicken Cheese Roll</div>
+      <div class="price">₹170</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Chicken Manchurian Roll</div>
+      <div class="price">₹150</div>
+    </div>
+
+    <!-- PARATHA -->
+    <div class="menu-item">
+      <div>Aloo Paratha</div>
+      <div class="price">₹70</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Gobi Paratha</div>
+      <div class="price">₹80</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Mix Veg Paratha</div>
+      <div class="price">₹90</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Paneer Paratha</div>
+      <div class="price">₹90</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Paneer Cheese Paratha</div>
+      <div class="price">₹110</div>
+    </div>
+
+  </div>
+</section>
+
+<!-- 05 CHINESE -->
+<section id="chinese">
+  <img src="images/menulite-05-chinese.jpg" alt="Chinese Veg & Non-Veg">
+
+  <h2>Chinese (Veg & Non-Veg)</h2>
+
+  <div class="menu-list">
+
+    <!-- VEG CHINESE -->
+    <div class="menu-item">
+      <div>Veg Chowmein</div>
+      <div class="price">₹150</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Veg Noodles</div>
+      <div class="price">₹150</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Veg Manchurian</div>
+      <div class="price">₹160</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Manchurian Noodles</div>
+      <div class="price">₹170</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Paneer Manchurian Noodles</div>
+      <div class="price">₹190</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Corn Chilli</div>
+      <div class="price">₹170</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Paneer Chilli</div>
+      <div class="price">₹220</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Mushroom Chilli</div>
+      <div class="price">₹220</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Chana Chilli</div>
+      <div class="price">₹180</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Veg Crispy</div>
+      <div class="price">₹180</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Paneer Crispy</div>
+      <div class="price">₹220</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Veg 65</div>
+      <div class="price">₹180</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Paneer 65</div>
+      <div class="price">₹220</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Veg Fried Rice</div>
+      <div class="price">₹180</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Manchurian Fried Rice</div>
+      <div class="price">₹190</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Schezwan Fried Rice</div>
+      <div class="price">₹180</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Combination Fried Rice</div>
+      <div class="price">₹240</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Paneer Fried Rice</div>
+      <div class="price">₹220</div>
+    </div>
+
+    <!-- NON-VEG CHINESE -->
+    <div class="menu-item">
+      <div>Chicken Noodles</div>
+      <div class="price">₹220</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Chicken Manchurian</div>
+      <div class="price">₹240</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Chicken Manchurian Noodles</div>
+      <div class="price">₹240</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Egg Noodles</div>
+      <div class="price">₹150</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Egg Chilli</div>
+      <div class="price">₹180</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Chicken Chilli</div>
+      <div class="price">₹220</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Chicken 65</div>
+      <div class="price">₹220</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Garlic Chicken</div>
+      <div class="price">₹220</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Chicken Lollipop</div>
+      <div class="price">₹250</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Crispy Chicken</div>
+      <div class="price">₹220</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Black Pepper Chicken</div>
+      <div class="price">₹180</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Jungli Chicken</div>
+      <div class="price">₹220</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Chicken Fried Rice</div>
+      <div class="price">₹210</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Chicken Schezwan Fried Rice</div>
+      <div class="price">₹240</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Egg Fried Rice</div>
+      <div class="price">₹190</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Egg Schezwan Fried Rice</div>
+      <div class="price">₹200</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Chicken Manchurian Rice</div>
+      <div class="price">₹240</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Chicken Combination Fried Rice</div>
+      <div class="price">₹290</div>
+    </div>
+
+  </div>
+</section>
+
+<!-- 06 STARTERS & TANDOOR -->
+<section id="starters">
+  <img src="images/menulite-06-starters-tandoor.jpg" alt="Starters & Tandoor">
+
+  <h2>Starters & Tandoor</h2>
+
+  <div class="menu-list">
+
+    <!-- TANDOORI VEG -->
+    <div class="menu-item">
+      <div>Paneer Tikka</div>
+      <div class="price">₹220</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Paneer Malai Tikka</div>
+      <div class="price">₹260</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Veg Seekh Kabab</div>
+      <div class="price">₹190</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Paneer Haryali Tikka</div>
+      <div class="price">₹240</div>
+    </div>
+
+    <!-- TANDOORI CHICKEN -->
+    <div class="menu-item">
+      <div>Chicken Tandoori <span>(Half / Full)</span></div>
+      <div class="price">₹240 / ₹460</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Chicken Tandoori Kabab <span>(Half / Full)</span></div>
+      <div class="price">₹240 / ₹460</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Chicken Tikka</div>
+      <div class="price">₹260</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Chicken Malai Tikka</div>
+      <div class="price">₹290</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Chicken Haryali Tikka</div>
+      <div class="price">₹280</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Chicken Garlic Tikka</div>
+      <div class="price">₹280</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Chicken Seekh Kabab</div>
+      <div class="price">₹290</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Chicken Achari Tikka</div>
+      <div class="price">₹280</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Chicken Nawabi Tikka</div>
+      <div class="price">₹330</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Chicken Kaleji Tandoori Roast</div>
+      <div class="price">₹190</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Chicken Murg Musalam</div>
+      <div class="price">₹999</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Mutton Shami Kabab</div>
+      <div class="price">₹460</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Mutton Tikka</div>
+      <div class="price">₹460</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Fish Tikka</div>
+      <div class="price">₹380</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Fish Garlic</div>
+      <div class="price">₹390</div>
+    </div>
+
+    <!-- STARTERS -->
+    <div class="menu-item">
+      <div>Paneer Pakoda</div>
+      <div class="price">₹170</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Hara Bhara Kabab</div>
+      <div class="price">₹160</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Paneer Cheese Ball</div>
+      <div class="price">₹170</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Jungli Paneer</div>
+      <div class="price">₹210</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Boiled Egg</div>
+      <div class="price">₹50</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Fry Egg</div>
+      <div class="price">₹70</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Egg Omelette</div>
+      <div class="price">₹90</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Egg Cheese Omelette</div>
+      <div class="price">₹120</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Chicken Oil Roast</div>
+      <div class="price">₹200</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Tangadi Fry</div>
+      <div class="price">₹210</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Chicken Lapeta</div>
+      <div class="price">₹210</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Chicken Tawa Bhuna</div>
+      <div class="price">₹220</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Chicken Boti Fry</div>
+      <div class="price">₹190</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Chicken Nargis Kabab</div>
+      <div class="price">₹280</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Fish Oil Fry</div>
+      <div class="price">₹260</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Fish Bhuna</div>
+      <div class="price">₹270</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Fish Lapeta</div>
+      <div class="price">₹270</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Fish Finger</div>
+      <div class="price">₹270</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Butter Paper Fish</div>
+      <div class="price">₹270</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Mutton Lapeta</div>
+      <div class="price">₹290</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Mutton Tawa Bhuna</div>
+      <div class="price">₹290</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Mutton Nargis Kabab</div>
+      <div class="price">₹380</div>
+    </div>
+
+  </div>
+</section>
+
+<!-- 07 VEG MAIN COURSE -->
+<section id="veg-main">
+  <img src="images/menulite-07-veg-main-course.jpg" alt="Veg Main Course">
+
+  <h2>Veg Main Course</h2>
+
+  <div class="menu-list">
+
+    <div class="menu-item">
+      <div>Mix Veg</div>
+      <div class="price">₹190</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Veg Maratha</div>
+      <div class="price">₹190</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Veg Kolhapuri</div>
+      <div class="price">₹190</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Veg Hyderabadi</div>
+      <div class="price">₹190</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Veg Angara</div>
+      <div class="price">₹220</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Veg Keema Kasturi</div>
+      <div class="price">₹210</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Veg Maharaja</div>
+      <div class="price">₹220</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Veg Kofta</div>
+      <div class="price">₹220</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Veg Malai Kofta</div>
+      <div class="price">₹250</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Methi Mutter Malai</div>
+      <div class="price">₹260</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Mutter Masala</div>
+      <div class="price">₹190</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Baigan Bharta</div>
+      <div class="price">₹190</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Tomato Chutney</div>
+      <div class="price">₹150</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Sev Bhaji</div>
+      <div class="price">₹190</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Veg Egg Curry</div>
+      <div class="price">₹190</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Veg Kadai</div>
+      <div class="price">₹190</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Paneer Masala</div>
+      <div class="price">₹220</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Paneer Kadai</div>
+      <div class="price">₹220</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Paneer Lachedar</div>
+      <div class="price">₹220</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Paneer Kolhapuri</div>
+      <div class="price">₹220</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Paneer Bhurji</div>
+      <div class="price">₹250</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Paneer Patiyala</div>
+      <div class="price">₹230</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Paneer Mutter</div>
+      <div class="price">₹240</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Paneer Butter Masala</div>
+      <div class="price">₹270</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Paneer Angara</div>
+      <div class="price">₹220</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Paneer Tikka Masala</div>
+      <div class="price">₹280</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Paneer Kaju Masala</div>
+      <div class="price">₹290</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Mushroom Masala</div>
+      <div class="price">₹230</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Paneer Mushroom Masala</div>
+      <div class="price">₹290</div>
+    </div>
+
+  </div>
+</section>
+
+<!-- 08 CHICKEN MAIN COURSE -->
+<section id="chicken-main">
+  <img src="images/menulite-08-chicken-main-course.jpg" alt="Chicken Main Course">
+
+  <h2>Chicken Main Course</h2>
+
+  <div class="menu-list">
+
+    <!-- CHICKEN (BOILER) -->
+    <div class="menu-item">
+      <div><strong>Chicken (Boiler)</strong> <span>(4 / 8 / 16 Pcs)</span></div>
+      <div class="price"></div>
+    </div>
+
+    <div class="menu-item">
+      <div>Chicken Curry</div>
+      <div class="price">₹200 / ₹380 / ₹750</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Chicken Masala</div>
+      <div class="price">₹220 / ₹400 / ₹750</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Chicken Kadai</div>
+      <div class="price">₹230 / ₹410 / ₹760</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Chicken Bhantinda</div>
+      <div class="price">₹290 / ₹550 / ₹950</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Chicken Butter</div>
+      <div class="price">₹250 / ₹450 / ₹850</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Chicken Kolhapuri</div>
+      <div class="price">₹230 / ₹450 / ₹850</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Chicken Rara</div>
+      <div class="price">₹250 / ₹480 / ₹880</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Chicken Patiyala</div>
+      <div class="price">₹250 / ₹480 / ₹850</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Chicken Handi</div>
+      <div class="price">₹240 / ₹450 / ₹800</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Chicken Saoji</div>
+      <div class="price">₹240 / ₹450 / ₹850</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Chicken Afghani</div>
+      <div class="price">₹260 / ₹480 / ₹860</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Chicken Dhaba</div>
+      <div class="price">₹240 / ₹450 / ₹850</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Chicken Maharaja</div>
+      <div class="price">₹260 / ₹480 / ₹850</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Chicken Tikka Masala</div>
+      <div class="price">₹280</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Chicken Keema</div>
+      <div class="price">₹240</div>
+    </div>
+
+    <!-- CHICKEN COCKRAIL -->
+    <div class="menu-item">
+      <div><strong>Chicken Cockrail</strong> <span>(4 / 8 / 16 Pcs)</span></div>
+      <div class="price"></div>
+    </div>
+
+    <div class="menu-item">
+      <div>Chicken Curry</div>
+      <div class="price">₹260 / ₹480 / ₹850</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Chicken Dhaba</div>
+      <div class="price">₹260 / ₹480 / ₹850</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Chicken Saoji</div>
+      <div class="price">₹260 / ₹480 / ₹850</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Chicken Masala</div>
+      <div class="price">₹260 / ₹480 / ₹850</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Chicken Kolhapuri</div>
+      <div class="price">₹260 / ₹480 / ₹850</div>
+    </div>
+
+    <!-- CHICKEN DESI -->
+    <div class="menu-item">
+      <div><strong>Chicken Desi</strong> <span>(4 / 8 / 16 Pcs)</span></div>
+      <div class="price"></div>
+    </div>
+
+    <div class="menu-item">
+      <div>Chicken Curry</div>
+      <div class="price">₹290 / ₹550 / ₹1050</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Chicken Dhaba</div>
+      <div class="price">₹290 / ₹560 / ₹1050</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Chicken Saoji</div>
+      <div class="price">₹290 / ₹560 / ₹1050</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Chicken Masala</div>
+      <div class="price">₹290 / ₹560 / ₹1050</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Chicken Kolhapuri</div>
+      <div class="price">₹290 / ₹560 / ₹1050</div>
+    </div>
+
+  </div>
+</section>
+
+<!-- 09 MUTTON MAIN COURSE -->
+<section id="mutton-main">
+  <img src="images/menulite-09-mutton-main-course.jpg" alt="Mutton Main Course">
+
+  <h2>Mutton Main Course</h2>
+
+  <div class="menu-list">
+
+    <div class="menu-item">
+      <div>Mutton Curry <span>(Half / Full / Family)</span></div>
+      <div class="price">₹280 / ₹550 / ₹1050</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Mutton Masala <span>(Half / Full / Family)</span></div>
+      <div class="price">₹280 / ₹550 / ₹1050</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Mutton Saoji <span>(Half / Full / Family)</span></div>
+      <div class="price">₹280 / ₹550 / ₹1050</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Mutton Malwani <span>(Half / Full / Family)</span></div>
+      <div class="price">₹300 / ₹580 / ₹1100</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Mutton Kolhapuri <span>(Half / Full / Family)</span></div>
+      <div class="price">₹280 / ₹550 / ₹1050</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Mutton Rara <span>(Half / Full / Family)</span></div>
+      <div class="price">₹320 / ₹600 / ₹1150</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Mutton Dhaba <span>(Half / Full / Family)</span></div>
+      <div class="price">₹280 / ₹580 / ₹1050</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Mutton Keema Kaleji <span>(Plate / Half)</span></div>
+      <div class="price">₹190 / ₹260</div>
+    </div>
+
+  </div>
+</section>
+
+<!-- 10 FISH & EGG -->
+<section id="fish-egg">
+  <img src="images/menulite-10-fish-egg.jpg" alt="Fish & Egg">
+
+  <h2>Fish & Egg</h2>
+
+  <div class="menu-list">
+
+    <div class="menu-item">
+      <div>Fish Curry</div>
+      <div class="price">₹240</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Fish Masala</div>
+      <div class="price">₹250</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Fish Tikka Masala</div>
+      <div class="price">—</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Fish Matka Curry</div>
+      <div class="price">₹380</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Egg Curry</div>
+      <div class="price">₹150</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Egg Masala</div>
+      <div class="price">₹160</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Egg Bhurji Curry</div>
+      <div class="price">₹150</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Egg Bhurji</div>
+      <div class="price">₹100</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Egg Lapeta</div>
+      <div class="price">₹150</div>
+    </div>
+
+  </div>
+</section>
+
+<!-- 11 DAL -->
+<section id="dal">
+  <img src="images/menulite-11-dal.jpg" alt="Dal">
+
+  <h2>Dal</h2>
+
+  <div class="menu-list">
+
+    <div class="menu-item">
+      <div>Dal Jeera</div>
+      <div class="price">₹120</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Plain Dal</div>
+      <div class="price">₹100</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Dal Tadka</div>
+      <div class="price">₹170</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Dal Fry</div>
+      <div class="price">₹150</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Lasuni Dal</div>
+      <div class="price">₹190</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Dal Kolhapuri</div>
+      <div class="price">₹160</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Dal Khichadi</div>
+      <div class="price">₹180</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Dal Khichadi Masala</div>
+      <div class="price">₹200</div>
+    </div>
+
+  </div>
+</section>
+
+<!-- 12 RICE & PULAO -->
+<section id="rice-pulao">
+  <img src="images/menulite-12-rice-pulao.jpg" alt="Rice & Pulao">
+
+  <h2>Rice & Pulao</h2>
+
+  <div class="menu-list">
+
+    <div class="menu-item">
+      <div>Plain Rice <span>(Half / Full)</span></div>
+      <div class="price">₹70 / ₹110</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Jeera Rice <span>(Half / Full)</span></div>
+      <div class="price">₹80 / ₹130</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Jeera Garlic Rice <span>(Full)</span></div>
+      <div class="price">₹150</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Mutter Rice <span>(Full)</span></div>
+      <div class="price">₹110</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Veg Pulao <span>(Half / Full)</span></div>
+      <div class="price">₹120 / ₹220</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Mutter Pulao <span>(Half / Full)</span></div>
+      <div class="price">₹120 / ₹220</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Mushroom Pulao <span>(Half / Full)</span></div>
+      <div class="price">₹130 / ₹240</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Veg Matka Biryani</div>
+      <div class="price">₹350</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Veg Hyderabadi Biryani <span>(Half / Full)</span></div>
+      <div class="price">₹120 / ₹230</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Paneer Pulao <span>(Half / Full)</span></div>
+      <div class="price">₹130 / ₹250</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Paneer Biryani <span>(Half / Full)</span></div>
+      <div class="price">₹130 / ₹250</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Mushroom Biryani <span>(Half / Full)</span></div>
+      <div class="price">₹130 / ₹250</div>
+    </div>
+
+  </div>
+</section>
+
+<!-- 13 ROTI & NAAN -->
+<section id="roti">
+  <img src="images/menulite-13-roti-naan.jpg" alt="Roti & Naan">
+
+  <h2>Roti & Naan</h2>
+
+  <div class="menu-list">
+
+    <div class="menu-item">
+      <div>Tawa Roti</div>
+      <div class="price">₹15</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Tandoori Roti</div>
+      <div class="price">₹20</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Tawa Paratha</div>
+      <div class="price">₹30</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Tawa Butter Paratha</div>
+      <div class="price">₹35</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Tandoori Paratha</div>
+      <div class="price">₹35</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Tandoori Butter Paratha</div>
+      <div class="price">₹40</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Lachha Paratha</div>
+      <div class="price">₹50</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Garlic Naan</div>
+      <div class="price">₹70</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Butter Naan</div>
+      <div class="price">₹50</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Plain Naan</div>
+      <div class="price">₹40</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Stuff Kulcha</div>
+      <div class="price">₹70</div>
+    </div>
+
+    <div class="menu-item">
+      <div>Plain Kulcha</div>
+      <div class="price">₹50</div>
+    </div>
+
+  </div>
+</section>
+
+<!-- 14 THALI -->
+<section id="thali">
+  <img src="images/menulite-14-thali.jpg" alt="Thali">
+
+  <h2>Thali</h2>
+
+  <div class="menu-list">
+
+    <div class="menu-item">
+      <div>
+        Veg Thali
+        <span>(Veg Sabji, Paneer Sabji, 4 Chapati / 3 Tandoor Roti, Dal Fry, Rice, Papad, Salad)</span>
+      </div>
+      <div class="price">₹160</div>
+    </div>
+
+    <div class="menu-item">
+      <div>
+        Special Veg Thali
+        <span>(Veg Sabji, Paneer Sabji, 4 Chapati / 3 Tandoor Roti, Dal Fry, Jeera Rice, Papad, Salad, Curd, Sweet)</span>
+      </div>
+      <div class="price">₹190</div>
+    </div>
+
+    <div class="menu-item">
+      <div>
+        Egg Thali
+        <span>(2 Egg Sabji, 4 Chapati / 3 Tandoor Roti, Biryani Rice, Papad, Salad)</span>
+      </div>
+      <div class="price">₹180</div>
+    </div>
+
+    <div class="menu-item">
+      <div>
+        Chicken Thali
+        <span>(Chicken Sabji – 2 Pcs, 4 Chapati / 3 Tandoor Roti, Chicken Biryani Rice – 1 Pc, Papad, Salad, Mattha)</span>
+      </div>
+      <div class="price">₹240</div>
+    </div>
+
+    <div class="menu-item">
+      <div>
+        Mutton Thali
+        <span>(Mutton Sabji – 2 Pcs, 4 Chapati / 3 Tandoor Roti, Mutton Biryani Rice – 1 Pc, Papad, Salad, Mattha)</span>
+      </div>
+      <div class="price">₹300</div>
+    </div>
+
+    <div class="menu-item">
+      <div>
+        Fish Thali
+        <span>(Fish Sabji – 2 Pcs, 4 Chapati / 3 Tandoor Roti, Fish Biryani Rice – 1 Pc, Papad, Salad, Mattha)</span>
+      </div>
+      <div class="price">₹280</div>
+    </div>
+
+  </div>
+</section>
+
+
+<footer>
+ Thank you for dining with us
+</footer>
+
+</body>
+</html>
